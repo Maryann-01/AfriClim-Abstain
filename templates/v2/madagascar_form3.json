@@ -1,0 +1,85 @@
+{
+ "description": "Form 3 of a Madagascar weather register: ground temperature, pressure and wind",
+ "zero_words": [],
+ "empty_words": [
+  "X",
+  "x",
+  "-"
+ ],
+ "table": {
+  "left": 0.0,
+  "right": 0.66,
+  "top": 0.05,
+  "bottom": 0.84
+ },
+ "skip": "the REMARQUES DIVERSES column on the right (sea-state words such as calme, belle, peu agitee)",
+ "calm_word": "CAL",
+ "columns": [
+  {
+   "name": "ground_min",
+   "meaning": "minimum temperature at the ground surface; usually empty",
+   "printed": 2
+  },
+  {
+   "name": "ground_max",
+   "meaning": "maximum temperature at the ground surface; usually empty",
+   "printed": 3
+  },
+  {
+   "name": "soil_30cm",
+   "meaning": "soil temperature at 30 cm; usually empty",
+   "printed": 4
+  },
+  {
+   "name": "soil_60cm",
+   "meaning": "soil temperature at 60 cm; usually empty",
+   "printed": 5
+  },
+  {
+   "name": "press_07",
+   "meaning": "barometric pressure at 07h, 5 digits (e.g. 10133)",
+   "printed": 6
+  },
+  {
+   "name": "press_12",
+   "meaning": "barometric pressure at 12h, 5 digits",
+   "printed": 7
+  },
+  {
+   "name": "press_17",
+   "meaning": "barometric pressure at 17h, 5 digits",
+   "printed": 8
+  },
+  {
+   "name": "wdir_07",
+   "meaning": "wind direction at 07h: compass letters (e.g. N, ESE, WSW) or a number from 01 to 36; if written together with the force like 18,02, give the first number",
+   "printed": 9
+  },
+  {
+   "name": "wspd_07",
+   "meaning": "wind force at 07h, a small number; if written like 18,02, give the second number",
+   "printed": 10
+  },
+  {
+   "name": "wdir_12",
+   "meaning": "wind direction at 12h: compass letters (e.g. N, ESE, WSW) or a number from 01 to 36; if written together with the force like 18,02, give the first number",
+   "printed": 11
+  },
+  {
+   "name": "wspd_12",
+   "meaning": "wind force at 12h, a small number; if written like 18,02, give the second number",
+   "printed": 12
+  },
+  {
+   "name": "wdir_17",
+   "meaning": "wind direction at 17h: compass letters (e.g. N, ESE, WSW) or a number from 01 to 36; if written together with the force like 18,02, give the first number",
+   "printed": 13
+  },
+  {
+   "name": "wspd_17",
+   "meaning": "wind force at 17h, a small number; if written like 18,02, give the second number",
+   "printed": 14
+  }
+ ],
+ "rules": []
+}

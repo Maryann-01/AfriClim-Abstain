@@ -1,0 +1,24 @@
+# Archive data (ICARUS / ACMAD): never commit
+data/
+*.xlsx
+*.xls
+*.zip
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.png
+!docs/figures/*.png
+
+# Model outputs: they contain readings of the sheets
+results/
+*.csv
+
+# Secrets
+.env
+kaggle.json
+
+# Python and Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

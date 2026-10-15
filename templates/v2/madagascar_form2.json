@@ -1,0 +1,122 @@
+{
+ "description": "Form 2 of a Madagascar weather register: temperature, humidity and cloud cover",
+ "zero_words": [],
+ "empty_words": [
+  "X",
+  "x",
+  "-"
+ ],
+ "table": {
+  "left": 0.0,
+  "right": 1.0,
+  "top": 0.05,
+  "bottom": 0.84
+ },
+ "skip": "the TOTAL and Moyenne rows",
+ "columns": [
+  {
+   "name": "t_min",
+   "meaning": "minimum temperature, 3 digits (e.g. 226)",
+   "printed": 2
+  },
+  {
+   "name": "t_max",
+   "meaning": "maximum temperature, 3 digits",
+   "printed": 3
+  },
+  {
+   "name": "t_mean",
+   "meaning": "mean temperature, 4 digits (e.g. 2625)",
+   "printed": 4
+  },
+  {
+   "name": "dry_07",
+   "meaning": "dry thermometer (Sec) at 07h, 3 digits",
+   "printed": 5
+  },
+  {
+   "name": "wet_07",
+   "meaning": "wet thermometer (Mouille) at 07h, 3 digits",
+   "printed": 6
+  },
+  {
+   "name": "diff_07",
+   "meaning": "difference dry minus wet at 07h",
+   "printed": 7
+  },
+  {
+   "name": "hum_07",
+   "meaning": "relative humidity (Etat hygrometrique) at 07h",
+   "printed": 8
+  },
+  {
+   "name": "dry_12",
+   "meaning": "dry thermometer (Sec) at 12h, 3 digits",
+   "printed": 9
+  },
+  {
+   "name": "wet_12",
+   "meaning": "wet thermometer (Mouille) at 12h, 3 digits",
+   "printed": 10
+  },
+  {
+   "name": "diff_12",
+   "meaning": "difference dry minus wet at 12h",
+   "printed": 11
+  },
+  {
+   "name": "hum_12",
+   "meaning": "relative humidity (Etat hygrometrique) at 12h",
+   "printed": 12
+  },
+  {
+   "name": "dry_17",
+   "meaning": "dry thermometer (Sec) at 17h, 3 digits",
+   "printed": 13
+  },
+  {
+   "name": "wet_17",
+   "meaning": "wet thermometer (Mouille) at 17h, 3 digits",
+   "printed": 14
+  },
+  {
+   "name": "diff_17",
+   "meaning": "difference dry minus wet at 17h",
+   "printed": 15
+  },
+  {
+   "name": "hum_17",
+   "meaning": "relative humidity (Etat hygrometrique) at 17h",
+   "printed": 16
+  },
+  {
+   "name": "cloud_07",
+   "meaning": "cloud cover (Nebulosite) at 07h; give only the number before any '/'",
+   "printed": 17
+  },
+  {
+   "name": "cloud_12",
+   "meaning": "cloud cover (Nebulosite) at 12h; give only the number before any '/'",
+   "printed": 18
+  },
+  {
+   "name": "cloud_17",
+   "meaning": "cloud cover (Nebulosite) at 17h; give only the number before any '/'",
+   "printed": 19
+  }
+ ],
+ "rules": [
+  {
+   "check": "t_mean == (t_min + t_max) * 5"
+  },
+  {
+   "check": "diff_07 == dry_07 - wet_07"
+  },
+  {
+   "check": "diff_12 == dry_12 - wet_12"
+  },
+  {
+   "check": "diff_17 == dry_17 - wet_17"
+  }
+ ]
+}
